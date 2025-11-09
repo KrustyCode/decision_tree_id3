@@ -263,8 +263,8 @@ class DecisionTreeID3(object):
 # Program Entry Point
 # ==========================================================
 if __name__ == "__main__":
-    document_path = "dataset_pakaian.csv"
-    target_attribute = "Kategori"
+    document_path = "YOUR_DATASET_PATH"
+    target_attribute = "DATASET_TARGET_NAME"
 
     decision_tree = DecisionTreeID3()
     decision_tree.build_tree(
